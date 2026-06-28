@@ -1,0 +1,13 @@
+{
+  "name": "AgroBiz Nigeria",
+  "short_name": "AgroBiz",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#14532D",
+  "description": "AgroBiz Nigeria - Offline-First Agricultural Business Management.",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
